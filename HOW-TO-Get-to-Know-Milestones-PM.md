@@ -1,0 +1,5 @@
+View the AppExchange listing [[http://labs.force.com/pm]]
+
+Learn how to work with Milestones PM, GitHub and your Developer Edition org -- read [[http://blog.sforce.com/sforce/2011/04/how-to-use-git-github-force-com-ide-open-source-labs-apps.html]].
+
+See a proposal about how to connect Milestones PM to your standard objects [[http://blog.sforce.com/sforce/2011/02/connect-milestones-pm-to-your-objects.html]].
