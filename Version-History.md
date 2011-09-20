@@ -1,0 +1,19 @@
+1.53 (2011-09-20)
+
+* Task Dependency
+** To make a task dependent on another, simply complete the "Predecessor Task" field.
+** Pred Tasks must be owned by the same Milestone
+** Task detail page now includes a "Successor Tasks" related list.
+** When you move a task, that move will fail if you move a task with successor tasks that you are not moving. 
+** When you move a series of tasks from the related list, if move tasks from multiple milestones and they all have successor tasks, it will fail.
+* Milestone Dependency
+** To make a task dependent on another, simply complete the "Predecessor Milestone" field.
+** Predecessor Milestones must be from the same project and at the same parent / child level as their successor task.
+** Milestone detail page now includes a "Successor Milestones" related list.
+** When you move a Milestone to another project and that Milestone has Successor Milestones, that move will fail UNLESS the original is a) a Child Milestone and b) You move ALL of the children in a series.
+* Task / Milestone Dependency Notes
+** Note that GANTT charts do not automatically refresh when you change dates using them.
+** Note that dates are not yet aware of days your should skip.
+* Main Menu page
+** Gives access to all pages from a single tab.
+** Designed to reduce the tab footprint of the app.
