@@ -19,3 +19,4 @@
  * Designed to reduce the tab footprint of the app.
 * Known Issues
  * Task and Milestone based Gantt charts do not automatically refresh on drag driven updates.
+ * Task and Milestone dependencies do not transfer with import and export.
