@@ -1,5 +1,6 @@
 References:
 
+* Check out version 1.53, live as of 2011-09-26.
 * [[http://boards.developerforce.com/t5/Force-com-Labs-Development-and/Milestones-PM-enhancements/m-p/275551/highlight/false#M680]]
 
 Milestone Dependency
