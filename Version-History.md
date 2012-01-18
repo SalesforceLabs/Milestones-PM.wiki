@@ -1,3 +1,13 @@
+1.57 (2012-01-18)
+* Japanese localization
+* Managed app -- Beta version -- https://t.co/c6quFRxA
+* Global settings for a couple of utility classes (thanks @tompatros!)
+* Chatter dependency abstraction (thanks @ca_peterson)
+* Unmanaged app -- https://t.co/u0yMznHm
+
+1.56 (2011-11)
+* introduced the managed app
+
 1.53 (2011-09-20)
 
 * Task Dependency
