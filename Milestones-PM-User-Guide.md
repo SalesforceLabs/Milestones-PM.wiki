@@ -1,4 +1,4 @@
-# Before you begin
+# DOC: Before you begin
 
 Before you start using Milestones PM you will need to install it into a new salesforce org or an existing salesforce org. If you will be using a new salesforce org you will want to create it in advance. To do this go to login.salesforce.com and click the link to sign up for free.
  
@@ -20,7 +20,7 @@ After installing the milestones PM application you will need to assign one or mo
 
 At this point you may want to explore the Getting Started project. To do this login as the user you created above and open the Milestones PM application. Click the “Getting Started” tab. Near the bottom of the page, you will see a button which reads “Click here to initialize”. This automated process will create a new sample project with milestones called ”HOWTO: Get Started with Milestones PM”. After executing this process, you can click the summary tab to explore this project.
 
-# Getting to know Milestones PM
+# DOC: Getting to know Milestones PM
 
 The milestones PM application consists of a nested parent-child relationship between projects, milestones, and tasks. This allows each project to have multiple milestones a milestone to have multiple tasks. In addition, each milestone may have one or more predecessor milestones and each milestone may have a parent milestone.
 For example the “HOW TO” consists of five milestones:
