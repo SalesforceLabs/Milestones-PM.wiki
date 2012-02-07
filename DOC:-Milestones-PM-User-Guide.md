@@ -48,7 +48,7 @@ Similarly, the milestone “Basic App Install” consists of three tasks:
 Now consider your projects, the milestones within these projects, and the tasks that make up each milestone.
 Milestones can have dependencies with one another. For example, you cannot construct the roof of a house before the walls are completed, and you cannot build the walls before completing the foundation. Constructing the roof is dependent on building the walls, and building the walls is dependent on laying the foundation. The Milestones PM application uses successor and child milestones to create these types of relationships.
 
-## Example:
+### Example:
 
 Using the homebuilding analogy, create a simple project for demonstration purposes. Click the Projects tab and then click the “new” button to create a new blank project.
 
