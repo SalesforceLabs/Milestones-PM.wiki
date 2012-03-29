@@ -1,0 +1,2 @@
+Installing Milestones PM for a client. They do consulting in their business. Is there any way to assign tasks to clients, employees or vendors? I thought of creating separate record types for each task, but thought that might break the app. Also is there any way to create a timesheet view for entering time on multiple projects so employees can enter a weeks worth of time charges in one fell swoop?
+Frank Moore frm214@yahoo.com
