@@ -1,5 +1,9 @@
 # DOC: Milestones PM User Guide
 
+## Video Examples
+
+Milestones PM and RFPs -- http://www.youtube.com/watch?v=CvjDrqsWjv8
+
 ## Before you begin
 
 Before you start using Milestones PM you will need to install it into a new salesforce org or an existing salesforce org. If you will be using a new salesforce org you will want to create it in advance. To do this go to login.salesforce.com and click the link to sign up for free.
