@@ -2,7 +2,7 @@
 
 ## Video Examples
 
-Milestones PM and RFPs -- http://www.youtube.com/watch?v=CvjDrqsWjv8
+Milestones PM and RFPs -- [http://www.youtube.com/watch?v=CvjDrqsWjv8](http://www.youtube.com/watch?v=CvjDrqsWjv8)
 
 ## Before you begin
 
