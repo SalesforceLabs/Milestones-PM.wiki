@@ -1,3 +1,6 @@
+1.60 (2012-04-30)
+* [See Milestone April 2012 Issues](https://github.com/ForceDotComLabs/Milestones-PM/issues?milestone=2&state=closed)
+
 1.57 (2012-01-18)
 * Japanese localization
 * Managed app -- Beta version -- https://t.co/c6quFRxA
