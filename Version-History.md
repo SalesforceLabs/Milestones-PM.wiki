@@ -1,3 +1,6 @@
+1.61 (2012-05-06)
+* Chatter Test failures when running user already following maximum records. [Issue 22](https://github.com/ForceDotComLabs/Milestones-PM/issues/22)
+
 1.60 (2012-04-30)
 * [See Milestone April 2012 Issues](https://github.com/ForceDotComLabs/Milestones-PM/issues?milestone=2&state=closed)
 
